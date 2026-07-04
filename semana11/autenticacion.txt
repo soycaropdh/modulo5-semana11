@@ -1,0 +1,8 @@
+
+El inicio de sesión permite comprobar que la persona que ingresa a la plataforma realmente es un usuario registrado. 
+Gracias a esto, cada persona puede acceder únicamente a las funciones que le corresponden según su rol. 
+
+Algunas secciones deben estar protegidas porque contienen información que no puede ser pública o permiten realizar cambios importantes.
+
+Por esa razón, es necesario proteger datos como contraseñas, documentos de identidad, 
+correos personales y cualquier otra información sensible de la comunidad.

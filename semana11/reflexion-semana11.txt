@@ -1,0 +1,20 @@
+
+El inicio de sesión o login permite verificar la identidad de las personas antes de que puedan 
+
+acceder a una plataforma. Esto ayuda a que cada usuario tenga acceso únicamente a las funciones 
+
+que le corresponden según su rol dentro del sistema. Por ejemplo, un administrador puede gestionar 
+
+la información, mientras que un usuario común solo puede consultar o registrar datos. 
+
+Algunas rutas deben estar protegidas porque contienen información privada o permiten realizar 
+
+acciones importantes que no cualquier persona debería modificar. 
+
+También es fundamental proteger los datos personales de la comunidad para evitar riesgos de seguridad. 
+
+Por esa razón, no se deben mostrar públicamente contraseñas, documentos de identidad, direcciones, 
+
+números de teléfono, correos personales, tokens o cualquier otro dato sensible. 
+
+De esta manera se protege la privacidad de los usuarios y se fortalece la confianza en la plataforma.

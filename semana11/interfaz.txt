@@ -1,0 +1,8 @@
+
+La plataforma tendría una pantalla principal donde los usuarios puedan consultar las incidencias registradas por la comunidad. 
+
+En la parte superior habría un botón para crear un nuevo reporte con información como el título, la descripción y la categoría del problema. 
+
+Cada publicación mostraría un botón para apoyar la iniciativa y un contador con el número de apoyos recibidos. 
+
+El diseño sería sencillo, fácil de entender y evitaría mostrar datos personales de quienes participan.

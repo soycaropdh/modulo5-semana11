@@ -1,0 +1,29 @@
+
+Entidad: Usuario
+
+Campos principales:
+
+    - (PK) id
+    - nombre
+    - correo
+    - rol
+
+Propósito:
+Guardar la información básica de las personas que participan en la plataforma y definir los permisos que tiene cada una.
+
+
+
+Entidad: Incidencia
+
+Campos principales:
+
+    - (PK) id
+    - (FK) id_usuario
+    - titulo
+    - descripcion
+    - categoria
+    - estado
+    - fecha
+
+Propósito:
+Registrar las situaciones reportadas por la comunidad para hacer seguimiento y conocer el avance de cada caso.
